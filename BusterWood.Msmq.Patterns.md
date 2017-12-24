@@ -1,4 +1,4 @@
-Easy to use messaging patterns for .NET built on `BusterWood.Msmq` (see below).
+Easy to use messaging patterns for .NET built on [[BusterWood.Msmq]].
 
 ### Summary
 
