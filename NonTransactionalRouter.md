@@ -12,4 +12,6 @@ Methods:
 
 The `NonTransactionalRouter` constructor takes an `router` argument of type `Func<Message, QueueWriter>` that is used to determine where to move the message to.
 
-Note: to route messages to multiple destination queues the `router` function should return a `QueueWriter` that sends to multiple destinations, e.g. multicast, distribution list or multi-element format name.
+### Routing a message to multiple destinations
+
+To route messages to multiple destination queues the `router` function should return a `QueueWriter` that sends to multiple destinations, e.g. multicast, distribution list or multi-element format name.
