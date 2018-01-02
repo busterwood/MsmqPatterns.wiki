@@ -1,4 +1,4 @@
-Create a `NonTransactionalRouter` to move messages to [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx).
+Create a `NonTransactionalRouter` to read an input *non-transactional queue* and send messages onto a destination queue.
 
 Properties:
 * `PeekProperties` the properties used when peeking for messages
