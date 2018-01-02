@@ -5,3 +5,4 @@ Static Methods:
 * `PathToFormatName()` gets the format name for a queue path
 * `MoveMessage()` moves a message between [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx)
 * `NewTempQueuePath()` creates a unique queue path name
+* `DeleteOldTempQueues()` removes all temporary queues created by processes that are no longer running
