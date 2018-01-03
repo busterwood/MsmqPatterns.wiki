@@ -1,6 +1,5 @@
 Create a `QueueDispatcher` to subscribe to a messages with matching labels.
 
-
 Methods:
 * `StartAsync()` to start the dispatcher
 * `StopAsync()` to stop the dispatcher
@@ -26,3 +25,6 @@ The follow *do not match* the example:
 * `hello.*.123` - wildcards are only valid for the last part
 * `**.123` - wildcards are only valid for the last part
 
+### Why?
+
+Sometimes you just observe published information, for example market prices, and multicast is an efficient way to distribute that type of information.  The information publisher may send more information than your application is interested in, so you can use a `QueueDispatcher` to filter the incoming multicast messages based on the label.
