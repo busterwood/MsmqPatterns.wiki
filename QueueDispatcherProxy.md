@@ -20,12 +20,16 @@ Send a message to the servers client request queue with:
 * `Label` set to label you want to subscribe too, which may end with wildards `*` or `**`
 * `ResponseQueue` set to the format name of the client-specific queue to send messages with matching labels too
 
+See [[QueueDispatcher]] for the supported label matching and wildcard syntax.
+
 ### How to unsubscribe
 
 Send a message to the servers client request queue with:
 * `AppSpecific` set to `PubSubProxyAction.Unsubscribe` (1)
 * `Label` set to label you want to subscribe too, which may end with wildards `*` or `**`
 * `ResponseQueue` set to the format name of the client-specific queue to send messages with matching labels too
+
+See [[QueueDispatcher]] for the supported label matching and wildcard syntax.
 
 ### How to cancel all subscriptions for a client
 
