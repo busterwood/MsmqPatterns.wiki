@@ -15,3 +15,6 @@ How about segmenting the traffic by some grouping?
 * use a different multicast address of each trading venue (exchange)
 * or use a different multicast *port* of each trading venue (but the same multicast address)
 
+## Background
+
+Multicast network packets are filtered by the network card on the receiving machine, so filtering by multicast address and port is CPU free.
