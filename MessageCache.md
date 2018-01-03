@@ -22,7 +22,7 @@ For example, to get the last message for label `Price.123` send a message to the
 * `ResponseQueue` set to the format name of the queue to send a reply to
 
 The cache will reply to the `ResponseQueue` with:
-* the last message for that subject or an empty message if no value is cached.
+* all the fields of the last message for that subject, `Body`, `Extension` etc, or an empty message if no value is cached.
 * `CorrelationId` set to the `Id` of the request message
 
 ### Remove a message from the cache
