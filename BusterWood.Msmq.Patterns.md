@@ -9,3 +9,7 @@ Easy to use messaging patterns for .NET built on [[BusterWood.Msmq]].
 * [[NonTransactionalRouter]] is used to route messages between non-transactional queues
 * [[MessageCache]] is used to store, by label, the last message coming from an input queue.  You can then get do various actions to the cache messages, e.g. read, list keys, remove and clear.
 * [[QueueCache]] is used to cache open queues, as opening queues is not cheap
+
+## Also see
+
+[[Message Logging]] pattern.
