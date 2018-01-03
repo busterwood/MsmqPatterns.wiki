@@ -8,3 +8,7 @@ A replacement for `System.Messaging` with features from MSMQ 3.0+, i.e. [subqueu
 * [[QueueTransaction]] used to commit or abort queue transactions
 
 [Poison message handling for transactional queues](https://msdn.microsoft.com/en-us/library/ms703179(v=vs.85).aspx) via the `TransactionAbortCount` and `TransactionMoveCount`properties and the `MarkRejected` method that sends notification to the message sender that the message was rejected.
+
+## Also see
+
+[[Differences from System.Messaging]]
