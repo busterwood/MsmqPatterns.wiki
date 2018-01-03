@@ -30,6 +30,7 @@ For example, to remove the last message for label `Price.123` send a message to 
 ### List the keys stored in the cache
 
 To list the keys in the cache send a message with:
+* `Label` set to `cache`
 * `AppSpecific` set to `CacheAction.ListKeys` (1)
 * `ResponseQueue` set to the format name of the queue to send a reply to
 
@@ -38,6 +39,7 @@ The cache will reply to the `ResponseQueue` with a message with a UTF-8 body con
 ### To clear the cache
 
 To remove all entries from the cache send a message to the caches input queue with:
+* `Label` set to `cache`
 * `AppSpecific` set to `CacheAction.Clear` (9)
 
 
