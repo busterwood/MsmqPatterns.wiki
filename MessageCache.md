@@ -1,0 +1,37 @@
+Create a `MessageCache` to store messages by label for an input queue, e.g. a multicast queue. 
+
+Properties:
+* `CachePrefix` the prefix used to identify cache request messages, defaults to `cache`
+
+Methods:
+* `StartAsync()` starts the cache
+* `StopAsync()` stops the cache
+* `Dispose()` also stops the cache
+
+### Why?
+
+Applications often want the last known value for a multicast subject, e.g. the last known market price.
+
+### Reading the cache
+
+You can request the last message for a `Label` by sending a message to the input queue with the `Label` prefixed by `cache.` and the message `ResponseQueue` property set.  The cache will reply to the `ResponseQueue` with the last message for that subject or an empty message if no value is cached.
+
+For example, to get the last message for label `Price.123` send a message to the cache's input queue with:
+* `Label` set to `cache.Price.123`
+* `AppSpecific` set to `CacheAction.Read` (0)
+
+### Remove a message from the cache
+
+For example, to remove the last message for label `Price.123` send a message to the cache's input queue with:
+* `Label` set to `cache.Price.123`
+* `AppSpecific` set to `CacheAction.Remove` (5)
+
+### List the keys stored in the cache
+
+To list the keys in the cache send a message with `AppSpecific` set to `CacheAction.ListKeys` (1) and the `ResponseQueue` set.  The cache will reply to the `ResponseQueue` with a message with a UTF-8 body containing multiple lines, one key per line.
+
+### To clear the cache
+
+To remove all entries from the cache send a message to the caches input queue with `AppSpecific` set to `CacheAction.Clear` (9).
+
+
