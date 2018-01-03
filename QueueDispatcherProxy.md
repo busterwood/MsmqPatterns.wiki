@@ -1,4 +1,4 @@
-A proxy for multicast queues with label based subscriptions, see [QueueDispatcher] for the supported label matching and wildcard syntax.
+A proxy for multicast queues with label based subscriptions, see [[QueueDispatcher]] for the supported label matching and wildcard syntax.
 
 Properties:
 * `ClientRequestQueueFormatName` the format name of the non-transactional queue that client requests are sent to
