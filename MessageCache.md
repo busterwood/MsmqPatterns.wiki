@@ -10,7 +10,7 @@ Methods:
 
 ### Why?
 
-Applications often want the last known value for a multicast subject, e.g. the last known market price.
+Applications often want the last known value for a multicast subject, e.g. the last known market price, or last held position, or current market exposure.
 
 ### Reading the cache
 
