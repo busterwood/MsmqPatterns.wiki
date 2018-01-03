@@ -19,6 +19,7 @@ You can request the last message for a `Label` by sending a message to the input
 For example, to get the last message for label `Price.123` send a message to the cache's input queue with:
 * `Label` set to `cache.Price.123`
 * `AppSpecific` set to `CacheAction.Read` (0)
+* `ResponseQueue` set to the format name of the queue to send a reply to
 
 ### Remove a message from the cache
 
@@ -28,10 +29,15 @@ For example, to remove the last message for label `Price.123` send a message to 
 
 ### List the keys stored in the cache
 
-To list the keys in the cache send a message with `AppSpecific` set to `CacheAction.ListKeys` (1) and the `ResponseQueue` set.  The cache will reply to the `ResponseQueue` with a message with a UTF-8 body containing multiple lines, one key per line.
+To list the keys in the cache send a message with:
+* `AppSpecific` set to `CacheAction.ListKeys` (1)
+* `ResponseQueue` set to the format name of the queue to send a reply to
+
+The cache will reply to the `ResponseQueue` with a message with a UTF-8 body containing multiple lines, one key per line.
 
 ### To clear the cache
 
-To remove all entries from the cache send a message to the caches input queue with `AppSpecific` set to `CacheAction.Clear` (9).
+To remove all entries from the cache send a message to the caches input queue with:
+* `AppSpecific` set to `CacheAction.Clear` (9)
 
 
