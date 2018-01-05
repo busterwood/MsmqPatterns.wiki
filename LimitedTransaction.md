@@ -1,4 +1,4 @@
-This class limits the number of open (native) MSMQ transactions in your application to a reasonable (configurable) level.
+This class limits the number of open (native) MSMQ transactions in your application to a reasonable level.
 
 Properties:
 * `MaxOpenTransactions` the maximum number of `LimitedTransaction` that can be open concurrently, defaults 5000
