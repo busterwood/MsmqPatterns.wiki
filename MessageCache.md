@@ -1,4 +1,4 @@
-Create a `MessageCache` to store messages by label for an input queue, e.g. a multicast queue. 
+Create a `MessageCache` to cache messages received via input queue, e.g. a multicast queue. Messages are cached by label, only the last message for a label is cached.
 
 Properties:
 * `CachePrefix` the prefix used to identify cache request messages, defaults to `cache`
