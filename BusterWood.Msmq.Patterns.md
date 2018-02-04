@@ -7,7 +7,7 @@ Easy to use messaging patterns for .NET built on [[BusterWood.Msmq]].
 * [[SubQueueRouter]] is used to route messages to [subqueues](https://msdn.microsoft.com/en-us/library/ms711414(v=vs.85).aspx)
 * [[TransactionalRouter]] is used to route batches of messages between transactional queues
 * [[NonTransactionalRouter]] is used to route messages between non-transactional queues
-* [[MessageCache]] is used to store, by label, the last message coming from an input queue.  You can then get do various actions to the cache messages, e.g. read, list keys, remove and clear.  Think Memcached for MSMQ.
+* [[MessageCache]] is used to store, by label, the last message coming from an input queue.  You can then get do various actions to the cache messages, e.g. read, list keys, remove and clear.
 * [[LimitedTransaction]] is used to limit the number of open transactions of a process.
 * [[QueueCache]] is used to cache open queues, as opening queues is not cheap
 
