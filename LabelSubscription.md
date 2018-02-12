@@ -28,3 +28,7 @@ The follow *do not match* the example:
 * `hello.world.123.abc`
 * `hello.*.123` - wildcards are only valid for the last part
 * `**.123` - wildcards are only valid for the last part
+
+## Also See
+
+[[LabelSubscriptionServer]].
